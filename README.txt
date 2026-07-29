@@ -1,4 +1,4 @@
-Unity Simple 2D RPG Portfolio
+Unity Simple 2D RPG Portfolio (Unity 6000.0.40f1)
 
 Overview
 
