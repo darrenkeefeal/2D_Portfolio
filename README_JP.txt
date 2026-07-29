@@ -1,4 +1,4 @@
-Unity シンプル 2D RPG ポートフォリオ
+Unity シンプル 2D RPG ポートフォリオ (Unity 6000.0.40f1)
 
 概要
 
